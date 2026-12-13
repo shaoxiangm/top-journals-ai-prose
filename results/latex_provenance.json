@@ -1,0 +1,4370 @@
+{
+ "macros": {
+  "dncells": {
+   "file": "results/derived_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "n_cells"
+   ]
+  },
+  "dtruncsigup": {
+   "file": "results/derived_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "trunc_sig_up"
+   ]
+  },
+  "dtruncsigdown": {
+   "file": "results/derived_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "trunc_sig_down"
+   ]
+  },
+  "dfullsigup": {
+   "file": "results/derived_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "full_sig_up"
+   ]
+  },
+  "dfullsigdown": {
+   "file": "results/derived_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "full_sig_down"
+   ]
+  },
+  "dmattrsigup": {
+   "file": "results/derived_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "mattr_sig_up"
+   ]
+  },
+  "dmattrsigdown": {
+   "file": "results/derived_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "mattr_sig_down"
+   ]
+  },
+  "dnumsigup": {
+   "file": "results/derived_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "num_sig_up"
+   ]
+  },
+  "dnumsigdown": {
+   "file": "results/derived_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "num_sig_down"
+   ]
+  },
+  "dnpanel": {
+   "file": "results/derived_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "n_panel"
+   ]
+  },
+  "dntop": {
+   "file": "results/derived_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "n_top"
+   ]
+  },
+  "dnstd": {
+   "file": "results/derived_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "n_std"
+   ]
+  },
+  "dstratamin": {
+   "file": "results/derived_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "strata_min"
+   ]
+  },
+  "dstratamax": {
+   "file": "results/derived_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "strata_max"
+   ]
+  },
+  "dnstrata": {
+   "file": "results/derived_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "n_strata"
+   ]
+  },
+  "Nraw": {
+   "file": "data/manifest.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "n_records_returned"
+   ]
+  },
+  "Nuniq": {
+   "file": "data/manifest.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "n_unique"
+   ]
+  },
+  "NapiPaid": {
+   "file": "data/manifest.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "api_calls_with_credit_cost"
+   ]
+  },
+  "NapiLogged": {
+   "file": "data/manifest.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "api_calls_logged"
+   ]
+  },
+  "Nfinal": {
+   "file": "results/audit_summary.csv",
+   "col": "n_in",
+   "fmt": "int",
+   "filt": {
+    "step": "final"
+   },
+   "key": null
+  },
+  "Njanoct": {
+   "file": "results/audit_summary.csv",
+   "col": "n_affected",
+   "fmt": "int",
+   "filt": {
+    "step": "final_janoct"
+   },
+   "key": null
+  },
+  "Dshort": {
+   "file": "results/audit_summary.csv",
+   "col": "n_affected",
+   "fmt": "int",
+   "filt": {
+    "step": "short"
+   },
+   "key": null
+  },
+  "Dlong": {
+   "file": "results/audit_summary.csv",
+   "col": "n_affected",
+   "fmt": "int",
+   "filt": {
+    "step": "long"
+   },
+   "key": null
+  },
+  "Dnoneng": {
+   "file": "results/audit_summary.csv",
+   "col": "n_affected",
+   "fmt": "int",
+   "filt": {
+    "step": "non_english"
+   },
+   "key": null
+  },
+  "Dtrunc": {
+   "file": "results/audit_summary.csv",
+   "col": "n_affected",
+   "fmt": "int",
+   "filt": {
+    "step": "truncated"
+   },
+   "key": null
+  },
+  "Dbiling": {
+   "file": "results/audit_summary.csv",
+   "col": "n_affected",
+   "fmt": "int",
+   "filt": {
+    "step": "bilingual"
+   },
+   "key": null
+  },
+  "Dhead": {
+   "file": "results/audit_summary.csv",
+   "col": "n_affected",
+   "fmt": "int",
+   "filt": {
+    "step": "headings"
+   },
+   "key": null
+  },
+  "Ddup": {
+   "file": "results/audit_summary.csv",
+   "col": "n_affected",
+   "fmt": "int",
+   "filt": {
+    "step": "dup_text"
+   },
+   "key": null
+  },
+  "NstyleVocab": {
+   "file": "results/instrument_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "n_style_vocab"
+   ]
+  },
+  "AUCmean": {
+   "file": "results/instrument_summary.json",
+   "col": null,
+   "fmt": "3",
+   "filt": null,
+   "key": [
+    "mean_auc"
+   ]
+  },
+  "AUCexcess": {
+   "file": "results/instrument_summary.json",
+   "col": null,
+   "fmt": "3",
+   "filt": null,
+   "key": [
+    "excess_rate_auc"
+   ]
+  },
+  "NwaveOne": {
+   "file": "results/instrument_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "n_wave1"
+   ]
+  },
+  "NwaveTwo": {
+   "file": "results/instrument_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "n_wave2"
+   ]
+  },
+  "Npersist": {
+   "file": "results/instrument_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "n_persistent"
+   ]
+  },
+  "Ntrain": {
+   "file": "results/instrument_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "n_train"
+   ]
+  },
+  "LateStyleCoef": {
+   "file": "results/rq1_late_vs_early.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "field": "__nan__"
+   },
+   "key": null
+  },
+  "LateStyleLo": {
+   "file": "results/rq1_late_vs_early.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "field": "__nan__"
+   },
+   "key": null
+  },
+  "LateStyleHi": {
+   "file": "results/rq1_late_vs_early.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "field": "__nan__"
+   },
+   "key": null
+  },
+  "LateStyleP": {
+   "file": "results/rq1_late_vs_early.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "outcome": "style_shift_z",
+    "field": "__nan__"
+   },
+   "key": null
+  },
+  "LateWaveOneCoef": {
+   "file": "results/rq1_late_vs_early.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "wave1_rate",
+    "field": "__nan__"
+   },
+   "key": null
+  },
+  "LateWaveOneLo": {
+   "file": "results/rq1_late_vs_early.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "wave1_rate",
+    "field": "__nan__"
+   },
+   "key": null
+  },
+  "LateWaveOneHi": {
+   "file": "results/rq1_late_vs_early.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "wave1_rate",
+    "field": "__nan__"
+   },
+   "key": null
+  },
+  "LateWaveOneP": {
+   "file": "results/rq1_late_vs_early.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "outcome": "wave1_rate",
+    "field": "__nan__"
+   },
+   "key": null
+  },
+  "LateWaveTwoCoef": {
+   "file": "results/rq1_late_vs_early.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "wave2_rate",
+    "field": "__nan__"
+   },
+   "key": null
+  },
+  "LateWaveTwoLo": {
+   "file": "results/rq1_late_vs_early.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "wave2_rate",
+    "field": "__nan__"
+   },
+   "key": null
+  },
+  "LateWaveTwoHi": {
+   "file": "results/rq1_late_vs_early.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "wave2_rate",
+    "field": "__nan__"
+   },
+   "key": null
+  },
+  "LateWaveTwoP": {
+   "file": "results/rq1_late_vs_early.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "outcome": "wave2_rate",
+    "field": "__nan__"
+   },
+   "key": null
+  },
+  "LateExcessCoef": {
+   "file": "results/rq1_late_vs_early.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "excess_rate",
+    "field": "__nan__"
+   },
+   "key": null
+  },
+  "LateExcessLo": {
+   "file": "results/rq1_late_vs_early.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "excess_rate",
+    "field": "__nan__"
+   },
+   "key": null
+  },
+  "LateExcessHi": {
+   "file": "results/rq1_late_vs_early.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "excess_rate",
+    "field": "__nan__"
+   },
+   "key": null
+  },
+  "LateExcessP": {
+   "file": "results/rq1_late_vs_early.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "outcome": "excess_rate",
+    "field": "__nan__"
+   },
+   "key": null
+  },
+  "StyleAllA": {
+   "file": "results/yearly_trajectories.csv",
+   "col": "mean",
+   "fmt": "2",
+   "filt": {
+    "group": "All",
+    "tier": "All",
+    "year": 2022,
+    "var": "style_shift_z"
+   },
+   "key": null
+  },
+  "StyleAllB": {
+   "file": "results/yearly_trajectories.csv",
+   "col": "mean",
+   "fmt": "2",
+   "filt": {
+    "group": "All",
+    "tier": "All",
+    "year": 2024,
+    "var": "style_shift_z"
+   },
+   "key": null
+  },
+  "StyleAllC": {
+   "file": "results/yearly_trajectories.csv",
+   "col": "mean",
+   "fmt": "2",
+   "filt": {
+    "group": "All",
+    "tier": "All",
+    "year": 2025,
+    "var": "style_shift_z"
+   },
+   "key": null
+  },
+  "StyleAllD": {
+   "file": "results/yearly_trajectories.csv",
+   "col": "mean",
+   "fmt": "2",
+   "filt": {
+    "group": "All",
+    "tier": "All",
+    "year": 2026,
+    "var": "style_shift_z"
+   },
+   "key": null
+  },
+  "TierAllCoef": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "janoct",
+    "group": "All"
+   },
+   "key": null
+  },
+  "TierAllLo": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "janoct",
+    "group": "All"
+   },
+   "key": null
+  },
+  "TierAllHi": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "janoct",
+    "group": "All"
+   },
+   "key": null
+  },
+  "TierAllP": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "janoct",
+    "group": "All"
+   },
+   "key": null
+  },
+  "TierAllFYCoef": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "fullyear",
+    "group": "All"
+   },
+   "key": null
+  },
+  "TierAllFYLo": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "fullyear",
+    "group": "All"
+   },
+   "key": null
+  },
+  "TierAllFYHi": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "fullyear",
+    "group": "All"
+   },
+   "key": null
+  },
+  "TierAllFYP": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "fullyear",
+    "group": "All"
+   },
+   "key": null
+  },
+  "TierSTEMCoef": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "janoct",
+    "group": "STEM"
+   },
+   "key": null
+  },
+  "TierSTEMLo": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "janoct",
+    "group": "STEM"
+   },
+   "key": null
+  },
+  "TierSTEMHi": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "janoct",
+    "group": "STEM"
+   },
+   "key": null
+  },
+  "TierSTEMP": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "janoct",
+    "group": "STEM"
+   },
+   "key": null
+  },
+  "TierSTEMFYCoef": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "fullyear",
+    "group": "STEM"
+   },
+   "key": null
+  },
+  "TierSTEMFYLo": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "fullyear",
+    "group": "STEM"
+   },
+   "key": null
+  },
+  "TierSTEMFYHi": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "fullyear",
+    "group": "STEM"
+   },
+   "key": null
+  },
+  "TierSTEMFYP": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "fullyear",
+    "group": "STEM"
+   },
+   "key": null
+  },
+  "TierHSSCoef": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "janoct",
+    "group": "HSS"
+   },
+   "key": null
+  },
+  "TierHSSLo": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "janoct",
+    "group": "HSS"
+   },
+   "key": null
+  },
+  "TierHSSHi": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "janoct",
+    "group": "HSS"
+   },
+   "key": null
+  },
+  "TierHSSP": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "janoct",
+    "group": "HSS"
+   },
+   "key": null
+  },
+  "TierHSSFYCoef": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "fullyear",
+    "group": "HSS"
+   },
+   "key": null
+  },
+  "TierHSSFYLo": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "fullyear",
+    "group": "HSS"
+   },
+   "key": null
+  },
+  "TierHSSFYHi": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "fullyear",
+    "group": "HSS"
+   },
+   "key": null
+  },
+  "TierHSSFYP": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "outcome": "style_shift_z",
+    "sample": "fullyear",
+    "group": "HSS"
+   },
+   "key": null
+  },
+  "TierAllExcessP": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "outcome": "excess_rate",
+    "sample": "janoct",
+    "group": "All"
+   },
+   "key": null
+  },
+  "TierAllExcessCoef": {
+   "file": "results/rq2_tier_post.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "outcome": "excess_rate",
+    "sample": "janoct",
+    "group": "All"
+   },
+   "key": null
+  },
+  "DidFirstStyleCoef": {
+   "file": "results/rq3_did.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "rule": "First author",
+    "outcome": "style_shift_z",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidFirstStyleLo": {
+   "file": "results/rq3_did.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "rule": "First author",
+    "outcome": "style_shift_z",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidFirstStyleHi": {
+   "file": "results/rq3_did.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "rule": "First author",
+    "outcome": "style_shift_z",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidFirstStyleP": {
+   "file": "results/rq3_did.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "rule": "First author",
+    "outcome": "style_shift_z",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "PlacFirstStyleCoef": {
+   "file": "results/rq3_did.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "rule": "First author",
+    "outcome": "style_shift_z",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "PlacFirstStyleLo": {
+   "file": "results/rq3_did.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "rule": "First author",
+    "outcome": "style_shift_z",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "PlacFirstStyleHi": {
+   "file": "results/rq3_did.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "rule": "First author",
+    "outcome": "style_shift_z",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "PlacFirstStyleP": {
+   "file": "results/rq3_did.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "rule": "First author",
+    "outcome": "style_shift_z",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "NFirstStyle": {
+   "file": "results/rq3_did.csv",
+   "col": "n",
+   "fmt": "int",
+   "filt": {
+    "rule": "First author",
+    "outcome": "style_shift_z",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidFirstExcessCoef": {
+   "file": "results/rq3_did.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "rule": "First author",
+    "outcome": "excess_rate",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidFirstExcessLo": {
+   "file": "results/rq3_did.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "rule": "First author",
+    "outcome": "excess_rate",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidFirstExcessHi": {
+   "file": "results/rq3_did.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "rule": "First author",
+    "outcome": "excess_rate",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidFirstExcessP": {
+   "file": "results/rq3_did.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "rule": "First author",
+    "outcome": "excess_rate",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "PlacFirstExcessCoef": {
+   "file": "results/rq3_did.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "rule": "First author",
+    "outcome": "excess_rate",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "PlacFirstExcessLo": {
+   "file": "results/rq3_did.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "rule": "First author",
+    "outcome": "excess_rate",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "PlacFirstExcessHi": {
+   "file": "results/rq3_did.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "rule": "First author",
+    "outcome": "excess_rate",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "PlacFirstExcessP": {
+   "file": "results/rq3_did.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "rule": "First author",
+    "outcome": "excess_rate",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "NFirstExcess": {
+   "file": "results/rq3_did.csv",
+   "col": "n",
+   "fmt": "int",
+   "filt": {
+    "rule": "First author",
+    "outcome": "excess_rate",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "PreFirst": {
+   "file": "results/rq3_event_study.csv",
+   "col": "pretrend_p",
+   "fmt": "3",
+   "filt": {
+    "rule": "First author",
+    "outcome": "style_shift_z",
+    "year": 2018
+   },
+   "key": null
+  },
+  "EsFirstLate": {
+   "file": "results/rq3_event_study.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "rule": "First author",
+    "outcome": "style_shift_z",
+    "year": 2026
+   },
+   "key": null
+  },
+  "DidLastStyleCoef": {
+   "file": "results/rq3_did.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "style_shift_z",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidLastStyleLo": {
+   "file": "results/rq3_did.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "style_shift_z",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidLastStyleHi": {
+   "file": "results/rq3_did.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "style_shift_z",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidLastStyleP": {
+   "file": "results/rq3_did.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "style_shift_z",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "PlacLastStyleCoef": {
+   "file": "results/rq3_did.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "style_shift_z",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "PlacLastStyleLo": {
+   "file": "results/rq3_did.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "style_shift_z",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "PlacLastStyleHi": {
+   "file": "results/rq3_did.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "style_shift_z",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "PlacLastStyleP": {
+   "file": "results/rq3_did.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "style_shift_z",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "NLastStyle": {
+   "file": "results/rq3_did.csv",
+   "col": "n",
+   "fmt": "int",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "style_shift_z",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidLastExcessCoef": {
+   "file": "results/rq3_did.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "excess_rate",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidLastExcessLo": {
+   "file": "results/rq3_did.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "excess_rate",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidLastExcessHi": {
+   "file": "results/rq3_did.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "excess_rate",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidLastExcessP": {
+   "file": "results/rq3_did.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "excess_rate",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "PlacLastExcessCoef": {
+   "file": "results/rq3_did.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "excess_rate",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "PlacLastExcessLo": {
+   "file": "results/rq3_did.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "excess_rate",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "PlacLastExcessHi": {
+   "file": "results/rq3_did.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "excess_rate",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "PlacLastExcessP": {
+   "file": "results/rq3_did.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "excess_rate",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "NLastExcess": {
+   "file": "results/rq3_did.csv",
+   "col": "n",
+   "fmt": "int",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "excess_rate",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "PreLast": {
+   "file": "results/rq3_event_study.csv",
+   "col": "pretrend_p",
+   "fmt": "3",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "style_shift_z",
+    "year": 2018
+   },
+   "key": null
+  },
+  "EsLastLate": {
+   "file": "results/rq3_event_study.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "rule": "Last/corresponding author",
+    "outcome": "style_shift_z",
+    "year": 2026
+   },
+   "key": null
+  },
+  "DidAllAuStyleCoef": {
+   "file": "results/rq3_did.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "style_shift_z",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidAllAuStyleLo": {
+   "file": "results/rq3_did.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "style_shift_z",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidAllAuStyleHi": {
+   "file": "results/rq3_did.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "style_shift_z",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidAllAuStyleP": {
+   "file": "results/rq3_did.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "style_shift_z",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "PlacAllAuStyleCoef": {
+   "file": "results/rq3_did.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "style_shift_z",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "PlacAllAuStyleLo": {
+   "file": "results/rq3_did.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "style_shift_z",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "PlacAllAuStyleHi": {
+   "file": "results/rq3_did.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "style_shift_z",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "PlacAllAuStyleP": {
+   "file": "results/rq3_did.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "style_shift_z",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "NAllAuStyle": {
+   "file": "results/rq3_did.csv",
+   "col": "n",
+   "fmt": "int",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "style_shift_z",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidAllAuExcessCoef": {
+   "file": "results/rq3_did.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "excess_rate",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidAllAuExcessLo": {
+   "file": "results/rq3_did.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "excess_rate",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidAllAuExcessHi": {
+   "file": "results/rq3_did.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "excess_rate",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "DidAllAuExcessP": {
+   "file": "results/rq3_did.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "excess_rate",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "PlacAllAuExcessCoef": {
+   "file": "results/rq3_did.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "excess_rate",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "PlacAllAuExcessLo": {
+   "file": "results/rq3_did.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "excess_rate",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "PlacAllAuExcessHi": {
+   "file": "results/rq3_did.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "excess_rate",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "PlacAllAuExcessP": {
+   "file": "results/rq3_did.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "excess_rate",
+    "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+   },
+   "key": null
+  },
+  "NAllAuExcess": {
+   "file": "results/rq3_did.csv",
+   "col": "n",
+   "fmt": "int",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "excess_rate",
+    "spec": "DiD 2018-2026 (post>=2023)"
+   },
+   "key": null
+  },
+  "PreAllAu": {
+   "file": "results/rq3_event_study.csv",
+   "col": "pretrend_p",
+   "fmt": "3",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "style_shift_z",
+    "year": 2018
+   },
+   "key": null
+  },
+  "EsAllAuLate": {
+   "file": "results/rq3_event_study.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "rule": "All authors",
+    "outcome": "style_shift_z",
+    "year": 2026
+   },
+   "key": null
+  },
+  "CitPrePpmlCoef": {
+   "file": "results/rq4_citations.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Pooled 2019-2021",
+    "model": "PPML"
+   },
+   "key": null
+  },
+  "CitPrePpmlLo": {
+   "file": "results/rq4_citations.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Pooled 2019-2021",
+    "model": "PPML"
+   },
+   "key": null
+  },
+  "CitPrePpmlHi": {
+   "file": "results/rq4_citations.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Pooled 2019-2021",
+    "model": "PPML"
+   },
+   "key": null
+  },
+  "CitPrePpmlP": {
+   "file": "results/rq4_citations.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "spec": "Pooled 2019-2021",
+    "model": "PPML"
+   },
+   "key": null
+  },
+  "CitNPre": {
+   "file": "results/rq4_citations.csv",
+   "col": "n",
+   "fmt": "int",
+   "filt": {
+    "spec": "Pooled 2019-2021",
+    "model": "PPML"
+   },
+   "key": null
+  },
+  "CitPreNbCoef": {
+   "file": "results/rq4_citations.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Pooled 2019-2021",
+    "model": "NB2"
+   },
+   "key": null
+  },
+  "CitPreNbLo": {
+   "file": "results/rq4_citations.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Pooled 2019-2021",
+    "model": "NB2"
+   },
+   "key": null
+  },
+  "CitPreNbHi": {
+   "file": "results/rq4_citations.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Pooled 2019-2021",
+    "model": "NB2"
+   },
+   "key": null
+  },
+  "CitPreNbP": {
+   "file": "results/rq4_citations.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "spec": "Pooled 2019-2021",
+    "model": "NB2"
+   },
+   "key": null
+  },
+  "CitPreOlsCoef": {
+   "file": "results/rq4_citations.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Pooled 2019-2021",
+    "model": "OLS log(1+c)"
+   },
+   "key": null
+  },
+  "CitPreOlsLo": {
+   "file": "results/rq4_citations.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Pooled 2019-2021",
+    "model": "OLS log(1+c)"
+   },
+   "key": null
+  },
+  "CitPreOlsHi": {
+   "file": "results/rq4_citations.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Pooled 2019-2021",
+    "model": "OLS log(1+c)"
+   },
+   "key": null
+  },
+  "CitPreOlsP": {
+   "file": "results/rq4_citations.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "spec": "Pooled 2019-2021",
+    "model": "OLS log(1+c)"
+   },
+   "key": null
+  },
+  "CitPostPpmlCoef": {
+   "file": "results/rq4_citations.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Pooled 2023-2024",
+    "model": "PPML"
+   },
+   "key": null
+  },
+  "CitPostPpmlLo": {
+   "file": "results/rq4_citations.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Pooled 2023-2024",
+    "model": "PPML"
+   },
+   "key": null
+  },
+  "CitPostPpmlHi": {
+   "file": "results/rq4_citations.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Pooled 2023-2024",
+    "model": "PPML"
+   },
+   "key": null
+  },
+  "CitPostPpmlP": {
+   "file": "results/rq4_citations.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "spec": "Pooled 2023-2024",
+    "model": "PPML"
+   },
+   "key": null
+  },
+  "CitNPost": {
+   "file": "results/rq4_citations.csv",
+   "col": "n",
+   "fmt": "int",
+   "filt": {
+    "spec": "Pooled 2023-2024",
+    "model": "PPML"
+   },
+   "key": null
+  },
+  "CitPostNbCoef": {
+   "file": "results/rq4_citations.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Pooled 2023-2024",
+    "model": "NB2"
+   },
+   "key": null
+  },
+  "CitPostNbLo": {
+   "file": "results/rq4_citations.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Pooled 2023-2024",
+    "model": "NB2"
+   },
+   "key": null
+  },
+  "CitPostNbHi": {
+   "file": "results/rq4_citations.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Pooled 2023-2024",
+    "model": "NB2"
+   },
+   "key": null
+  },
+  "CitPostNbP": {
+   "file": "results/rq4_citations.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "spec": "Pooled 2023-2024",
+    "model": "NB2"
+   },
+   "key": null
+  },
+  "CitPostOlsCoef": {
+   "file": "results/rq4_citations.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Pooled 2023-2024",
+    "model": "OLS log(1+c)"
+   },
+   "key": null
+  },
+  "CitPostOlsLo": {
+   "file": "results/rq4_citations.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Pooled 2023-2024",
+    "model": "OLS log(1+c)"
+   },
+   "key": null
+  },
+  "CitPostOlsHi": {
+   "file": "results/rq4_citations.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Pooled 2023-2024",
+    "model": "OLS log(1+c)"
+   },
+   "key": null
+  },
+  "CitPostOlsP": {
+   "file": "results/rq4_citations.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "spec": "Pooled 2023-2024",
+    "model": "OLS log(1+c)"
+   },
+   "key": null
+  },
+  "CitIntPpmlCoef": {
+   "file": "results/rq4_citations.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Interaction (post - pre)",
+    "model": "PPML"
+   },
+   "key": null
+  },
+  "CitIntPpmlLo": {
+   "file": "results/rq4_citations.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Interaction (post - pre)",
+    "model": "PPML"
+   },
+   "key": null
+  },
+  "CitIntPpmlHi": {
+   "file": "results/rq4_citations.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Interaction (post - pre)",
+    "model": "PPML"
+   },
+   "key": null
+  },
+  "CitIntPpmlP": {
+   "file": "results/rq4_citations.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "spec": "Interaction (post - pre)",
+    "model": "PPML"
+   },
+   "key": null
+  },
+  "CitNInt": {
+   "file": "results/rq4_citations.csv",
+   "col": "n",
+   "fmt": "int",
+   "filt": {
+    "spec": "Interaction (post - pre)",
+    "model": "PPML"
+   },
+   "key": null
+  },
+  "CitIntNbCoef": {
+   "file": "results/rq4_citations.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Interaction (post - pre)",
+    "model": "NB2"
+   },
+   "key": null
+  },
+  "CitIntNbLo": {
+   "file": "results/rq4_citations.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Interaction (post - pre)",
+    "model": "NB2"
+   },
+   "key": null
+  },
+  "CitIntNbHi": {
+   "file": "results/rq4_citations.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Interaction (post - pre)",
+    "model": "NB2"
+   },
+   "key": null
+  },
+  "CitIntNbP": {
+   "file": "results/rq4_citations.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "spec": "Interaction (post - pre)",
+    "model": "NB2"
+   },
+   "key": null
+  },
+  "CitIntOlsCoef": {
+   "file": "results/rq4_citations.csv",
+   "col": "coef",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Interaction (post - pre)",
+    "model": "OLS log(1+c)"
+   },
+   "key": null
+  },
+  "CitIntOlsLo": {
+   "file": "results/rq4_citations.csv",
+   "col": "lo",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Interaction (post - pre)",
+    "model": "OLS log(1+c)"
+   },
+   "key": null
+  },
+  "CitIntOlsHi": {
+   "file": "results/rq4_citations.csv",
+   "col": "hi",
+   "fmt": "s3",
+   "filt": {
+    "spec": "Interaction (post - pre)",
+    "model": "OLS log(1+c)"
+   },
+   "key": null
+  },
+  "CitIntOlsP": {
+   "file": "results/rq4_citations.csv",
+   "col": "p",
+   "fmt": "p",
+   "filt": {
+    "spec": "Interaction (post - pre)",
+    "model": "OLS log(1+c)"
+   },
+   "key": null
+  },
+  "CitRetention": {
+   "file": "results/model_summary.json",
+   "col": null,
+   "fmt": "pct1",
+   "filt": null,
+   "key": [
+    "rq4_retention"
+   ]
+  },
+  "CitNonSingleton": {
+   "file": "results/model_summary.json",
+   "col": null,
+   "fmt": "pct1",
+   "filt": null,
+   "key": [
+    "rq4_venue_nonsingleton_share"
+   ]
+  },
+  "CitNspecs": {
+   "file": "results/model_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "rq4_n_specs"
+   ]
+  },
+  "Nvenues": {
+   "file": "results/model_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "n_venues"
+   ]
+  },
+  "CitN": {
+   "file": "results/model_summary.json",
+   "col": null,
+   "fmt": "int",
+   "filt": null,
+   "key": [
+    "rq4_n"
+   ]
+  },
+  "CitAllConverged": {
+   "file": "results/model_summary.json",
+   "key": [
+    "rq4_all_converged"
+   ],
+   "fmt": "bool"
+  },
+  "RateUnderscoresA": {
+   "file": "results/canonical_buzzword_check.csv",
+   "col": "rate_P0",
+   "fmt": "pct1",
+   "filt": {
+    "word": "underscores"
+   },
+   "key": null
+  },
+  "RateUnderscoresB": {
+   "file": "results/canonical_buzzword_check.csv",
+   "col": "rate_P1",
+   "fmt": "pct1",
+   "filt": {
+    "word": "underscores"
+   },
+   "key": null
+  },
+  "RateUnderscoresC": {
+   "file": "results/canonical_buzzword_check.csv",
+   "col": "rate_P2",
+   "fmt": "pct1",
+   "filt": {
+    "word": "underscores"
+   },
+   "key": null
+  },
+  "RateIntricateA": {
+   "file": "results/canonical_buzzword_check.csv",
+   "col": "rate_P0",
+   "fmt": "pct1",
+   "filt": {
+    "word": "intricate"
+   },
+   "key": null
+  },
+  "RateIntricateB": {
+   "file": "results/canonical_buzzword_check.csv",
+   "col": "rate_P1",
+   "fmt": "pct1",
+   "filt": {
+    "word": "intricate"
+   },
+   "key": null
+  },
+  "RateIntricateC": {
+   "file": "results/canonical_buzzword_check.csv",
+   "col": "rate_P2",
+   "fmt": "pct1",
+   "filt": {
+    "word": "intricate"
+   },
+   "key": null
+  },
+  "RateCrucialA": {
+   "file": "results/canonical_buzzword_check.csv",
+   "col": "rate_P0",
+   "fmt": "pct1",
+   "filt": {
+    "word": "crucial"
+   },
+   "key": null
+  },
+  "RateCrucialB": {
+   "file": "results/canonical_buzzword_check.csv",
+   "col": "rate_P1",
+   "fmt": "pct1",
+   "filt": {
+    "word": "crucial"
+   },
+   "key": null
+  },
+  "RateCrucialC": {
+   "file": "results/canonical_buzzword_check.csv",
+   "col": "rate_P2",
+   "fmt": "pct1",
+   "filt": {
+    "word": "crucial"
+   },
+   "key": null
+  },
+  "RateDelvesA": {
+   "file": "results/canonical_buzzword_check.csv",
+   "col": "rate_P0",
+   "fmt": "pct1",
+   "filt": {
+    "word": "delves"
+   },
+   "key": null
+  },
+  "RateDelvesB": {
+   "file": "results/canonical_buzzword_check.csv",
+   "col": "rate_P1",
+   "fmt": "pct1",
+   "filt": {
+    "word": "delves"
+   },
+   "key": null
+  },
+  "RateDelvesC": {
+   "file": "results/canonical_buzzword_check.csv",
+   "col": "rate_P2",
+   "fmt": "pct1",
+   "filt": {
+    "word": "delves"
+   },
+   "key": null
+  }
+ },
+ "tables": {
+  "tab1_panel": [
+   {
+    "file": "results/panel_summary.csv",
+    "filt": {
+     "field": "Computer Science",
+     "tier": "Standard"
+    },
+    "cols": [
+     [
+      "n_journals",
+      "int"
+     ],
+     [
+      "med_2yr",
+      "2"
+     ],
+     [
+      "med_h",
+      "int"
+     ],
+     [
+      "n_papers",
+      "int"
+     ],
+     [
+      "n_janoct",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/panel_summary.csv",
+    "filt": {
+     "field": "Computer Science",
+     "tier": "Top"
+    },
+    "cols": [
+     [
+      "n_journals",
+      "int"
+     ],
+     [
+      "med_2yr",
+      "2"
+     ],
+     [
+      "med_h",
+      "int"
+     ],
+     [
+      "n_papers",
+      "int"
+     ],
+     [
+      "n_janoct",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/panel_summary.csv",
+    "filt": {
+     "field": "Economics",
+     "tier": "Standard"
+    },
+    "cols": [
+     [
+      "n_journals",
+      "int"
+     ],
+     [
+      "med_2yr",
+      "2"
+     ],
+     [
+      "med_h",
+      "int"
+     ],
+     [
+      "n_papers",
+      "int"
+     ],
+     [
+      "n_janoct",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/panel_summary.csv",
+    "filt": {
+     "field": "Economics",
+     "tier": "Top"
+    },
+    "cols": [
+     [
+      "n_journals",
+      "int"
+     ],
+     [
+      "med_2yr",
+      "2"
+     ],
+     [
+      "med_h",
+      "int"
+     ],
+     [
+      "n_papers",
+      "int"
+     ],
+     [
+      "n_janoct",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/panel_summary.csv",
+    "filt": {
+     "field": "History",
+     "tier": "Standard"
+    },
+    "cols": [
+     [
+      "n_journals",
+      "int"
+     ],
+     [
+      "med_2yr",
+      "2"
+     ],
+     [
+      "med_h",
+      "int"
+     ],
+     [
+      "n_papers",
+      "int"
+     ],
+     [
+      "n_janoct",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/panel_summary.csv",
+    "filt": {
+     "field": "History",
+     "tier": "Top"
+    },
+    "cols": [
+     [
+      "n_journals",
+      "int"
+     ],
+     [
+      "med_2yr",
+      "2"
+     ],
+     [
+      "med_h",
+      "int"
+     ],
+     [
+      "n_papers",
+      "int"
+     ],
+     [
+      "n_janoct",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/panel_summary.csv",
+    "filt": {
+     "field": "Medicine",
+     "tier": "Standard"
+    },
+    "cols": [
+     [
+      "n_journals",
+      "int"
+     ],
+     [
+      "med_2yr",
+      "2"
+     ],
+     [
+      "med_h",
+      "int"
+     ],
+     [
+      "n_papers",
+      "int"
+     ],
+     [
+      "n_janoct",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/panel_summary.csv",
+    "filt": {
+     "field": "Medicine",
+     "tier": "Top"
+    },
+    "cols": [
+     [
+      "n_journals",
+      "int"
+     ],
+     [
+      "med_2yr",
+      "2"
+     ],
+     [
+      "med_h",
+      "int"
+     ],
+     [
+      "n_papers",
+      "int"
+     ],
+     [
+      "n_janoct",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/panel_summary.csv",
+    "filt": {
+     "field": "Physics & Astronomy",
+     "tier": "Standard"
+    },
+    "cols": [
+     [
+      "n_journals",
+      "int"
+     ],
+     [
+      "med_2yr",
+      "2"
+     ],
+     [
+      "med_h",
+      "int"
+     ],
+     [
+      "n_papers",
+      "int"
+     ],
+     [
+      "n_janoct",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/panel_summary.csv",
+    "filt": {
+     "field": "Physics & Astronomy",
+     "tier": "Top"
+    },
+    "cols": [
+     [
+      "n_journals",
+      "int"
+     ],
+     [
+      "med_2yr",
+      "2"
+     ],
+     [
+      "med_h",
+      "int"
+     ],
+     [
+      "n_papers",
+      "int"
+     ],
+     [
+      "n_janoct",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/panel_summary.csv",
+    "filt": {
+     "field": "Sociology",
+     "tier": "Standard"
+    },
+    "cols": [
+     [
+      "n_journals",
+      "int"
+     ],
+     [
+      "med_2yr",
+      "2"
+     ],
+     [
+      "med_h",
+      "int"
+     ],
+     [
+      "n_papers",
+      "int"
+     ],
+     [
+      "n_janoct",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/panel_summary.csv",
+    "filt": {
+     "field": "Sociology",
+     "tier": "Top"
+    },
+    "cols": [
+     [
+      "n_journals",
+      "int"
+     ],
+     [
+      "med_2yr",
+      "2"
+     ],
+     [
+      "med_h",
+      "int"
+     ],
+     [
+      "n_papers",
+      "int"
+     ],
+     [
+      "n_janoct",
+      "int"
+     ]
+    ],
+    "lead": 2
+   }
+  ],
+  "tab2_audit": [
+   {
+    "file": "results/audit_summary.csv",
+    "filt": {
+     "step": "sampled_unique"
+    },
+    "cols": [
+     [
+      "n_in",
+      "int"
+     ],
+     [
+      "n_affected",
+      "int"
+     ]
+    ],
+    "lead": 1
+   },
+   {
+    "file": "results/audit_summary.csv",
+    "filt": {
+     "step": "empty"
+    },
+    "cols": [
+     [
+      "n_in",
+      "int"
+     ],
+     [
+      "n_affected",
+      "int"
+     ]
+    ],
+    "lead": 1
+   },
+   {
+    "file": "results/audit_summary.csv",
+    "filt": {
+     "step": "html"
+    },
+    "cols": [
+     [
+      "n_in",
+      "int"
+     ],
+     [
+      "n_affected",
+      "int"
+     ]
+    ],
+    "lead": 1
+   },
+   {
+    "file": "results/audit_summary.csv",
+    "filt": {
+     "step": "copyright"
+    },
+    "cols": [
+     [
+      "n_in",
+      "int"
+     ],
+     [
+      "n_affected",
+      "int"
+     ]
+    ],
+    "lead": 1
+   },
+   {
+    "file": "results/audit_summary.csv",
+    "filt": {
+     "step": "headings"
+    },
+    "cols": [
+     [
+      "n_in",
+      "int"
+     ],
+     [
+      "n_affected",
+      "int"
+     ]
+    ],
+    "lead": 1
+   },
+   {
+    "file": "results/audit_summary.csv",
+    "filt": {
+     "step": "non_english"
+    },
+    "cols": [
+     [
+      "n_in",
+      "int"
+     ],
+     [
+      "n_affected",
+      "int"
+     ]
+    ],
+    "lead": 1
+   },
+   {
+    "file": "results/audit_summary.csv",
+    "filt": {
+     "step": "bilingual"
+    },
+    "cols": [
+     [
+      "n_in",
+      "int"
+     ],
+     [
+      "n_affected",
+      "int"
+     ]
+    ],
+    "lead": 1
+   },
+   {
+    "file": "results/audit_summary.csv",
+    "filt": {
+     "step": "truncated"
+    },
+    "cols": [
+     [
+      "n_in",
+      "int"
+     ],
+     [
+      "n_affected",
+      "int"
+     ]
+    ],
+    "lead": 1
+   },
+   {
+    "file": "results/audit_summary.csv",
+    "filt": {
+     "step": "short"
+    },
+    "cols": [
+     [
+      "n_in",
+      "int"
+     ],
+     [
+      "n_affected",
+      "int"
+     ]
+    ],
+    "lead": 1
+   },
+   {
+    "file": "results/audit_summary.csv",
+    "filt": {
+     "step": "long"
+    },
+    "cols": [
+     [
+      "n_in",
+      "int"
+     ],
+     [
+      "n_affected",
+      "int"
+     ]
+    ],
+    "lead": 1
+   },
+   {
+    "file": "results/audit_summary.csv",
+    "filt": {
+     "step": "dup_text"
+    },
+    "cols": [
+     [
+      "n_in",
+      "int"
+     ],
+     [
+      "n_affected",
+      "int"
+     ]
+    ],
+    "lead": 1
+   },
+   {
+    "file": "results/audit_summary.csv",
+    "filt": {
+     "step": "final"
+    },
+    "cols": [
+     [
+      "n_in",
+      "int"
+     ],
+     [
+      "n_affected",
+      "int"
+     ]
+    ],
+    "lead": 1
+   },
+   {
+    "file": "results/audit_summary.csv",
+    "filt": {
+     "step": "final_janoct"
+    },
+    "cols": [
+     [
+      "n_in",
+      "int"
+     ],
+     [
+      "n_affected",
+      "int"
+     ]
+    ],
+    "lead": 1
+   }
+  ],
+  "tab3_vocab": [
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "intricate"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "encompassing"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "additionally"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "utilizing"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "crucial"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "significance"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "learning"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "research"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "underscores"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "underscoring"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "underscore"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "actionable"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "underexplored"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "integrates"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "insufficiently"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "emphasizing"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "aligns"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "offering"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "advancing"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/excess_vocabulary_markers.csv",
+    "filt": {
+     "word": "enhances"
+    },
+    "cols": [
+     [
+      "rate_P0",
+      "pct1"
+     ],
+     [
+      "rate_P1",
+      "pct1"
+     ],
+     [
+      "rate_P2",
+      "pct1"
+     ],
+     [
+      "ratio_P1_P0",
+      "2"
+     ],
+     [
+      "ratio_P2_P1",
+      "2"
+     ],
+     [
+      "n_fields_sig_up_P1",
+      "int"
+     ],
+     [
+      "n_fields_sig_up_P2",
+      "int"
+     ]
+    ],
+    "lead": 2
+   }
+  ],
+  "tab4_did": [
+   {
+    "file": "results/rq2_tier_post.csv",
+    "filt": {
+     "outcome": "style_shift_z",
+     "sample": "janoct",
+     "group": "All"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq2_tier_post.csv",
+    "filt": {
+     "outcome": "style_shift_z",
+     "sample": "janoct",
+     "group": "STEM"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq2_tier_post.csv",
+    "filt": {
+     "outcome": "style_shift_z",
+     "sample": "janoct",
+     "group": "HSS"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq2_tier_post.csv",
+    "filt": {
+     "outcome": "excess_rate",
+     "sample": "janoct",
+     "group": "All"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq2_tier_post.csv",
+    "filt": {
+     "outcome": "excess_rate",
+     "sample": "janoct",
+     "group": "STEM"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq2_tier_post.csv",
+    "filt": {
+     "outcome": "excess_rate",
+     "sample": "janoct",
+     "group": "HSS"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq2_tier_post.csv",
+    "filt": {
+     "outcome": "style_shift_z",
+     "sample": "fullyear",
+     "group": "All"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq2_tier_post.csv",
+    "filt": {
+     "outcome": "style_shift_z",
+     "sample": "fullyear",
+     "group": "STEM"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq2_tier_post.csv",
+    "filt": {
+     "outcome": "style_shift_z",
+     "sample": "fullyear",
+     "group": "HSS"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq2_tier_post.csv",
+    "filt": {
+     "outcome": "excess_rate",
+     "sample": "fullyear",
+     "group": "All"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq2_tier_post.csv",
+    "filt": {
+     "outcome": "excess_rate",
+     "sample": "fullyear",
+     "group": "STEM"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq2_tier_post.csv",
+    "filt": {
+     "outcome": "excess_rate",
+     "sample": "fullyear",
+     "group": "HSS"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq3_did.csv",
+    "filt": {
+     "rule": "First author",
+     "outcome": "style_shift_z",
+     "spec": "DiD 2018-2026 (post>=2023)"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq3_did.csv",
+    "filt": {
+     "rule": "First author",
+     "outcome": "style_shift_z",
+     "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq3_did.csv",
+    "filt": {
+     "rule": "First author",
+     "outcome": "excess_rate",
+     "spec": "DiD 2018-2026 (post>=2023)"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq3_did.csv",
+    "filt": {
+     "rule": "First author",
+     "outcome": "excess_rate",
+     "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq3_did.csv",
+    "filt": {
+     "rule": "Last/corresponding author",
+     "outcome": "style_shift_z",
+     "spec": "DiD 2018-2026 (post>=2023)"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq3_did.csv",
+    "filt": {
+     "rule": "Last/corresponding author",
+     "outcome": "style_shift_z",
+     "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq3_did.csv",
+    "filt": {
+     "rule": "Last/corresponding author",
+     "outcome": "excess_rate",
+     "spec": "DiD 2018-2026 (post>=2023)"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq3_did.csv",
+    "filt": {
+     "rule": "Last/corresponding author",
+     "outcome": "excess_rate",
+     "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq3_did.csv",
+    "filt": {
+     "rule": "All authors",
+     "outcome": "style_shift_z",
+     "spec": "DiD 2018-2026 (post>=2023)"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq3_did.csv",
+    "filt": {
+     "rule": "All authors",
+     "outcome": "style_shift_z",
+     "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq3_did.csv",
+    "filt": {
+     "rule": "All authors",
+     "outcome": "excess_rate",
+     "spec": "DiD 2018-2026 (post>=2023)"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   },
+   {
+    "file": "results/rq3_did.csv",
+    "filt": {
+     "rule": "All authors",
+     "outcome": "excess_rate",
+     "spec": "Temporal placebo 2018-2022 (fake post>=2020)"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 4
+   }
+  ],
+  "tab5_citations": [
+   {
+    "file": "results/rq4_citations.csv",
+    "filt": {
+     "spec": "Pooled 2019-2021",
+     "model": "PPML"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/rq4_citations.csv",
+    "filt": {
+     "spec": "Pooled 2019-2021",
+     "model": "NB2"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/rq4_citations.csv",
+    "filt": {
+     "spec": "Pooled 2019-2021",
+     "model": "OLS log(1+c)"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/rq4_citations.csv",
+    "filt": {
+     "spec": "Pooled 2023-2024",
+     "model": "PPML"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/rq4_citations.csv",
+    "filt": {
+     "spec": "Pooled 2023-2024",
+     "model": "NB2"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/rq4_citations.csv",
+    "filt": {
+     "spec": "Pooled 2023-2024",
+     "model": "OLS log(1+c)"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/rq4_citations.csv",
+    "filt": {
+     "spec": "Interaction (post - pre)",
+     "model": "PPML"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/rq4_citations.csv",
+    "filt": {
+     "spec": "Interaction (post - pre)",
+     "model": "NB2"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 2
+   },
+   {
+    "file": "results/rq4_citations.csv",
+    "filt": {
+     "spec": "Interaction (post - pre)",
+     "model": "OLS log(1+c)"
+    },
+    "cols": [
+     [
+      "coef",
+      "s3"
+     ],
+     [
+      "lo",
+      "s3"
+     ],
+     [
+      "hi",
+      "s3"
+     ],
+     [
+      "p",
+      "p"
+     ],
+     [
+      "n",
+      "int"
+     ]
+    ],
+    "lead": 2
+   }
+  ]
+ }
+}

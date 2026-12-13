@@ -1,0 +1,23 @@
+\begin{table}[t]\centering\small
+\caption{Sequential data audit.}\label{tab:audit}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrl}
+\toprule
+Audit step & $N$ in & $N$ affected & Action \\
+\midrule
+Sampled records (unique work ids) & 39,304 & 0 & --- \\
+Empty reconstructed abstract & 39,304 & 0 & dropped \\
+HTML tags/entities stripped & 39,304 & 11 & stripped \\
+Copyright tail stripped & 39,304 & 80 & stripped \\
+Structured-abstract headings stripped & 39,304 & 3,637 & stripped \\
+Non-English (langdetect or $>$1\% non-Latin script) & 39,304 & 99 & dropped \\
+Bilingual leakage (one half not English) & 39,205 & 1 & dropped \\
+Truncated (ends with ellipsis) & 39,204 & 100 & dropped \\
+Short abstract ($<$100 words) & 39,104 & 2,989 & dropped \\
+Over-long abstract ($>$600 words) & 36,115 & 479 & dropped \\
+Duplicate abstract text & 35,636 & 3 & dropped \\
+Final audited analysis sample & 35,633 & 0 & --- \\
+of which published Jan-Oct (matched-month sample) & 35,633 & 30,153 & subset \\
+\bottomrule
+\end{tabular}}
+\end{table}

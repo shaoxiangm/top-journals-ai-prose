@@ -1,0 +1,103 @@
+{
+ "all_pass": true,
+ "figures": [
+  {
+   "file": "fig1_vocab_evolution.png",
+   "W": 3817,
+   "H": 2178,
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "y_first": 138,
+   "top15_nonbg_pixels": 0,
+   "border8_nonbg_pixels": 0,
+   "pass": true
+  },
+  {
+   "file": "fig2_top_vs_standard.png",
+   "W": 3701,
+   "H": 2137,
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "y_first": 138,
+   "top15_nonbg_pixels": 0,
+   "border8_nonbg_pixels": 0,
+   "pass": true
+  },
+  {
+   "file": "fig3_linguistic_did.png",
+   "W": 3692,
+   "H": 2137,
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "y_first": 135,
+   "top15_nonbg_pixels": 0,
+   "border8_nonbg_pixels": 0,
+   "pass": true
+  },
+  {
+   "file": "fig4_homogenization_controlled.png",
+   "W": 3612,
+   "H": 2137,
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "y_first": 138,
+   "top15_nonbg_pixels": 0,
+   "border8_nonbg_pixels": 0,
+   "pass": true
+  },
+  {
+   "file": "fig5_citation_returns.png",
+   "W": 3607,
+   "H": 2178,
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "y_first": 138,
+   "top15_nonbg_pixels": 0,
+   "border8_nonbg_pixels": 0,
+   "pass": true
+  },
+  {
+   "file": "x_cover.png",
+   "W": 1600,
+   "H": 900,
+   "bg": [
+    15,
+    23,
+    42
+   ],
+   "y_first": 130,
+   "top15_nonbg_pixels": 0,
+   "border8_nonbg_pixels": 0,
+   "pass": true
+  },
+  {
+   "file": "paper_page1_preview.png",
+   "W": 2550,
+   "H": 3300,
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "y_first": 476,
+   "top15_nonbg_pixels": 0,
+   "border8_nonbg_pixels": 0,
+   "pass": true
+  }
+ ]
+}

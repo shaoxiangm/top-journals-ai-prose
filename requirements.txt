@@ -1,0 +1,13 @@
+python>=3.11
+requests
+pandas
+numpy
+scipy
+pyarrow
+scikit-learn>=1.5
+statsmodels>=0.14
+patsy
+langdetect
+matplotlib
+Pillow
+# system: pdflatex, bibtex (TeX Live), pdftoppm (poppler-utils)

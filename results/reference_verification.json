@@ -1,0 +1,98 @@
+{
+ "kobak2025": {
+  "doi": "10.1126/sciadv.adt3813",
+  "source": "crossref",
+  "title": "Delving into LLM-assisted writing in biomedical publications through excess vocabulary",
+  "year": 2025,
+  "venue": "Science Advances",
+  "n_authors": 4
+ },
+ "liang2023detectors": {
+  "doi": "10.1016/j.patter.2023.100779",
+  "source": "crossref",
+  "title": "GPT detectors are biased against non-native English writers",
+  "year": 2023,
+  "venue": "Patterns",
+  "n_authors": 5
+ },
+ "santossilva2006": {
+  "doi": "10.1162/rest.88.4.641",
+  "source": "crossref",
+  "title": "The Log of Gravity",
+  "year": 2006,
+  "venue": "The Review of Economics and Statistics",
+  "n_authors": 2
+ },
+ "cameron1990": {
+  "doi": "10.1016/0304-4076(90)90014-k",
+  "source": "crossref",
+  "title": "Regression-based tests for overdispersion in the Poisson model",
+  "year": 1990,
+  "venue": "Journal of Econometrics",
+  "n_authors": 2
+ },
+ "mccarthy2010": {
+  "doi": "10.3758/brm.42.2.381",
+  "source": "crossref",
+  "title": "MTLD, vocd-D, and HD-D: A validation study of sophisticated approaches to lexical diversity assessment",
+  "year": 2010,
+  "venue": "Behavior Research Methods",
+  "n_authors": 2
+ },
+ "covington2010": {
+  "doi": "10.1080/09296171003643098",
+  "source": "crossref",
+  "title": "Cutting the Gordian Knot: The Moving-Average Type\u2013Token Ratio (MATTR)",
+  "year": 2010,
+  "venue": "Journal of Quantitative Linguistics",
+  "n_authors": 2
+ },
+ "amano2023": {
+  "doi": "10.1371/journal.pbio.3002184",
+  "source": "crossref",
+  "title": "The manifold costs of being a non-native English speaker in science",
+  "year": 2023,
+  "venue": "PLOS Biology",
+  "n_authors": 11
+ },
+ "priem2022": {
+  "doi": "10.48550/arxiv.2205.01833",
+  "source": "openalex",
+  "title": "OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts",
+  "year": 2022,
+  "venue": "arXiv preprint",
+  "n_authors": 3
+ },
+ "liang2024mapping": {
+  "doi": "10.48550/arxiv.2404.01268",
+  "source": "openalex",
+  "title": "Quantifying large language model usage in scientific papers",
+  "year": 2025,
+  "venue": "arXiv preprint (OpenAlex primary venue: Nature Human Behaviour)",
+  "n_authors": 14
+ },
+ "liang2024monitoring": {
+  "doi": "10.48550/arxiv.2403.07183",
+  "source": "openalex",
+  "title": "Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews",
+  "year": 2024,
+  "venue": "arXiv preprint (OpenAlex primary venue: International Conference on Machine Learning)",
+  "n_authors": 12
+ },
+ "gray2024": {
+  "doi": "10.48550/arxiv.2403.16887",
+  "source": "openalex",
+  "title": "ChatGPT \"contamination\": estimating the prevalence of LLMs in the scholarly literature",
+  "year": 2024,
+  "venue": "arXiv preprint",
+  "n_authors": 1
+ },
+ "fortunato2018": {
+  "doi": "10.1126/science.aao0185",
+  "source": "crossref",
+  "title": "Science of science",
+  "year": 2018,
+  "venue": "Science",
+  "n_authors": 14
+ }
+}

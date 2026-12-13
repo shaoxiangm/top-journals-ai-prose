@@ -1,0 +1,17 @@
+{
+ "n_cells": 12,
+ "trunc_sig_up": 0,
+ "trunc_sig_down": 6,
+ "full_sig_up": 4,
+ "full_sig_down": 1,
+ "mattr_sig_up": 12,
+ "mattr_sig_down": 0,
+ "num_sig_up": 3,
+ "num_sig_down": 1,
+ "n_panel": 140,
+ "n_top": 59,
+ "n_std": 81,
+ "strata_min": 93,
+ "strata_max": 398,
+ "n_strata": 108
+}

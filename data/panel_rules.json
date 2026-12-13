@@ -1,0 +1,41 @@
+{
+ "created_utc": "2026-12-13T04:13:20+00:00",
+ "common_filter": "has_abstract:true,language:en,type:article,primary_location.source.type:journal",
+ "years": [
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "min_per_year": 10,
+ "min_field_share": 0.3,
+ "n_top": 12,
+ "n_std": 18,
+ "std_band": [
+  0.25,
+  0.65
+ ],
+ "groupby_page_size": 200,
+ "doc": "Step 1: build and freeze the fixed two-tier journal panel from OpenAlex.\nRules (all programmatic, documented in data/panel_rules.json):\n 1. For each field x year (2018-2026), group eligible works (English journal articles with abstracts whose primary\n    topic is in the field) by primary source; keep the 200 highest-volume sources per field-year (OpenAlex group_by page).\n 2. Active/continuous pool: sources present with >= MIN_PER_YEAR eligible field articles in EVERY year 2018-2026.\n 3. A source in several fields' pools is assigned to the field where it has the most eligible articles; it must also\n    devote >= MIN_FIELD_SHARE of all its eligible 2018-2026 articles to that field (field-dominant journals only).\n 4. Impact = mean of within-field percentile ranks of summary_stats.2yr_mean_citedness and summary_stats.h_index.\n 5. Top/Selective tier = top N_TOP by impact.  Standard/Broad tier = N_STD sources evenly spaced in impact rank\n    within the 25th-65th impact percentile band of the field pool.\n",
+ "pool_sizes": {
+  "Computer Science": 58,
+  "Economics": 31,
+  "History": 20,
+  "Medicine": 53,
+  "Physics & Astronomy": 109,
+  "Sociology": 29
+ },
+ "eligible_sizes": {
+  "Computer Science": 47,
+  "Economics": 29,
+  "History": 18,
+  "Medicine": 47,
+  "Physics & Astronomy": 85,
+  "Sociology": 22
+ }
+}

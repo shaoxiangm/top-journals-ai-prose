@@ -1,0 +1,263 @@
+{
+ "checks": [
+  {
+   "name": "tweet variants 140-210 words",
+   "ok": true,
+   "detail": "[173, 167]"
+  },
+  {
+   "name": "article 1300-1650 words (markers excluded and included)",
+   "ok": true,
+   "detail": "{'without_markers': 1568, 'with_markers': 1586}"
+  },
+  {
+   "name": "paragraphs <= 4 sentences (mobile)",
+   "ok": true,
+   "detail": "max sentences in a paragraph: 4"
+  },
+  {
+   "name": "marker + file exists x_cover.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "marker + file exists fig1_vocab_evolution.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "marker + file exists fig2_top_vs_standard.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "marker + file exists fig3_linguistic_did.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "marker + file exists fig4_homogenization_controlled.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "marker + file exists fig5_citation_returns.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tweet image exists paper_page1_preview.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tweet image exists fig2_top_vs_standard.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Wave-1 words are Wave-1 in CSV",
+   "ok": true,
+   "detail": "['crucial', 'encompassing', 'intricate', 'utilizing']"
+  },
+  {
+   "name": "Wave-2 words are Wave-2 in CSV",
+   "ok": true,
+   "detail": "['actionable', 'aligns', 'emphasizing', 'insufficiently', 'integrates', 'underexplored', 'underscores']"
+  },
+  {
+   "name": "no topical leftovers as examples",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no author-productivity mention",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no misconduct/accusation words",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no country names/rankings",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Anglophone vs Non-Anglophone wording",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "credit line present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "RQ4 controls listed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "link placeholders",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "claim present in article: audited N = 35,633",
+   "ok": true,
+   "detail": "35,633"
+  },
+  {
+   "name": "claim present in article: citation N = 19,684",
+   "ok": true,
+   "detail": "19,684"
+  },
+  {
+   "name": "claim present in article: journals = 140",
+   "ok": true,
+   "detail": "140"
+  },
+  {
+   "name": "claim present in article: top journals = 59",
+   "ok": true,
+   "detail": "59"
+  },
+  {
+   "name": "claim present in article: standard journals = 81",
+   "ok": true,
+   "detail": "81"
+  },
+  {
+   "name": "claim present in article: Wave-2 count = 217",
+   "ok": true,
+   "detail": "217"
+  },
+  {
+   "name": "claim present in article: Top x Post = -0.013",
+   "ok": true,
+   "detail": "-0.013"
+  },
+  {
+   "name": "claim present in article: Top x Post p = 0.860",
+   "ok": true,
+   "detail": "0.860"
+  },
+  {
+   "name": "claim present in article: tier lo = -0.160",
+   "ok": true,
+   "detail": "-0.160"
+  },
+  {
+   "name": "claim present in article: tier hi = +0.133",
+   "ok": true,
+   "detail": "+0.133"
+  },
+  {
+   "name": "claim present in article: late style (2dp) = +1.16",
+   "ok": true,
+   "detail": "+1.16"
+  },
+  {
+   "name": "claim present in article: DiD first author = +0.468",
+   "ok": true,
+   "detail": "+0.468"
+  },
+  {
+   "name": "claim present in article: DiD lo = +0.377",
+   "ok": true,
+   "detail": "+0.377"
+  },
+  {
+   "name": "claim present in article: DiD hi = +0.559",
+   "ok": true,
+   "detail": "+0.559"
+  },
+  {
+   "name": "claim present in article: FE retention = 100.0%",
+   "ok": true,
+   "detail": "100.0%"
+  },
+  {
+   "name": "claim present in article: PPML 2023-24 = +0.022",
+   "ok": true,
+   "detail": "+0.022"
+  },
+  {
+   "name": "claim present in article: PPML p = 0.351",
+   "ok": true,
+   "detail": "0.351"
+  },
+  {
+   "name": "claim present in article: 100-token cosine = 0 show a significant rise and 6 show a significant fall",
+   "ok": true,
+   "detail": "0 show a significant rise and 6 show a significant fall"
+  },
+  {
+   "name": "claim present in article: MATTR cells = 12 of 12 cells",
+   "ok": true,
+   "detail": "12 of 12 cells"
+  },
+  {
+   "name": "claim present in article: full-abstract cosine = 4 cells rise and 1 fall",
+   "ok": true,
+   "detail": "4 cells rise and 1 fall"
+  },
+  {
+   "name": "tweet 1 contains N = 35,633",
+   "ok": true,
+   "detail": "35,633"
+  },
+  {
+   "name": "tweet 1 contains Top x Post = -0.013",
+   "ok": true,
+   "detail": "-0.013"
+  },
+  {
+   "name": "tweet 1 contains p = 0.860",
+   "ok": true,
+   "detail": "0.860"
+  },
+  {
+   "name": "tweet 1 contains cit N = 19,684",
+   "ok": true,
+   "detail": "19,684"
+  },
+  {
+   "name": "tweet 1 contains retention = 100.0%",
+   "ok": true,
+   "detail": "100.0%"
+  },
+  {
+   "name": "tweet 1 contains 0 of 12 = 0 of 12",
+   "ok": true,
+   "detail": "0 of 12"
+  },
+  {
+   "name": "tweet 1 contains +1.16 = +1.16",
+   "ok": true,
+   "detail": "+1.16"
+  },
+  {
+   "name": "every numeric token traceable to results/*.csv|json (or structural whitelist)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headline numbers also appear in paper_v2.pdf text",
+   "ok": true,
+   "detail": "[]"
+  }
+ ],
+ "all_pass": true,
+ "word_counts": {
+  "variants": [
+   173,
+   167
+  ],
+  "article_without_markers": 1568,
+  "article_with_markers": 1586
+ }
+}

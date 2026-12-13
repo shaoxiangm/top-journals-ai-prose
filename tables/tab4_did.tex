@@ -1,0 +1,34 @@
+\begin{table}[t]\centering\small
+\caption{RQ2 tier and RQ3 linguistic difference-in-differences. All models include journal FE and field$\times$year FE; SEs clustered by journal.}\label{tab:did}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllrrrr}
+\toprule
+Term & Outcome & Sample / rule & Group & Coef. & 95\% CI & $p$ & $N$ \\
+\midrule
+Top$\times$Post & style\_shift\_z & janoct & All & -0.013 & [-0.160, +0.133] & 0.860 & 30,153 \\
+Top$\times$Post & style\_shift\_z & janoct & STEM & -0.027 & [-0.236, +0.183] & 0.804 & 17,312 \\
+Top$\times$Post & style\_shift\_z & janoct & HSS & +0.004 & [-0.197, +0.205] & 0.967 & 12,841 \\
+Top$\times$Post & excess\_rate & janoct & All & -0.031 & [-0.300, +0.239] & 0.823 & 30,153 \\
+Top$\times$Post & excess\_rate & janoct & STEM & +0.043 & [-0.304, +0.389] & 0.810 & 17,312 \\
+Top$\times$Post & excess\_rate & janoct & HSS & -0.126 & [-0.544, +0.292] & 0.554 & 12,841 \\
+Top$\times$Post & style\_shift\_z & fullyear & All & -0.052 & [-0.189, +0.085] & 0.455 & 35,633 \\
+Top$\times$Post & style\_shift\_z & fullyear & STEM & -0.062 & [-0.251, +0.126] & 0.518 & 20,388 \\
+Top$\times$Post & style\_shift\_z & fullyear & HSS & -0.039 & [-0.239, +0.161] & 0.702 & 15,245 \\
+Top$\times$Post & excess\_rate & fullyear & All & -0.054 & [-0.306, +0.198] & 0.673 & 35,633 \\
+Top$\times$Post & excess\_rate & fullyear & STEM & +0.025 & [-0.292, +0.341] & 0.879 & 20,388 \\
+Top$\times$Post & excess\_rate & fullyear & HSS & -0.157 & [-0.556, +0.243] & 0.442 & 15,245 \\
+NonAnglo$\times$Post & style\_shift\_z & First author & Jan--Oct & +0.468 & [+0.377, +0.559] & $<$0.001 & 28,585 \\
+NonAnglo$\times$Fake2020 & style\_shift\_z & First author & Jan--Oct & +0.027 & [-0.050, +0.105] & 0.488 & 15,663 \\
+NonAnglo$\times$Post & excess\_rate & First author & Jan--Oct & +0.881 & [+0.679, +1.082] & $<$0.001 & 28,585 \\
+NonAnglo$\times$Fake2020 & excess\_rate & First author & Jan--Oct & -0.034 & [-0.189, +0.120] & 0.663 & 15,663 \\
+NonAnglo$\times$Post & style\_shift\_z & Last/corr. & Jan--Oct & +0.454 & [+0.368, +0.539] & $<$0.001 & 28,628 \\
+NonAnglo$\times$Fake2020 & style\_shift\_z & Last/corr. & Jan--Oct & +0.030 & [-0.048, +0.109] & 0.450 & 15,685 \\
+NonAnglo$\times$Post & excess\_rate & Last/corr. & Jan--Oct & +0.859 & [+0.672, +1.046] & $<$0.001 & 28,628 \\
+NonAnglo$\times$Fake2020 & excess\_rate & Last/corr. & Jan--Oct & -0.027 & [-0.184, +0.129] & 0.733 & 15,685 \\
+NonAnglo$\times$Post & style\_shift\_z & All authors & Jan--Oct & +0.455 & [+0.359, +0.551] & $<$0.001 & 23,780 \\
+NonAnglo$\times$Fake2020 & style\_shift\_z & All authors & Jan--Oct & +0.042 & [-0.051, +0.135] & 0.376 & 12,863 \\
+NonAnglo$\times$Post & excess\_rate & All authors & Jan--Oct & +0.921 & [+0.709, +1.133] & $<$0.001 & 23,780 \\
+NonAnglo$\times$Fake2020 & excess\_rate & All authors & Jan--Oct & -0.046 & [-0.228, +0.136] & 0.619 & 12,863 \\
+\bottomrule
+\end{tabular}}
+\end{table}

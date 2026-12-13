@@ -1,0 +1,38 @@
+{
+ "n_checked_values": 607,
+ "n_macros": 198,
+ "n_table_rows": 78,
+ "n_failures": 0,
+ "failures": [],
+ "undefined_macros_used": [],
+ "refs_in_bib": 12,
+ "refs_cited": [
+  "amano2023",
+  "cameron1990",
+  "covington2010",
+  "fortunato2018",
+  "gray2024",
+  "kobak2025",
+  "liang2023detectors",
+  "liang2024mapping",
+  "liang2024monitoring",
+  "mccarthy2010",
+  "priem2022",
+  "santossilva2006"
+ ],
+ "refs_cited_not_in_bib": [],
+ "refs_live_verified": {
+  "kobak2025": "crossref",
+  "liang2023detectors": "crossref",
+  "santossilva2006": "crossref",
+  "cameron1990": "crossref",
+  "mccarthy2010": "crossref",
+  "covington2010": "crossref",
+  "amano2023": "crossref",
+  "priem2022": "openalex",
+  "liang2024mapping": "openalex",
+  "liang2024monitoring": "openalex",
+  "gray2024": "openalex",
+  "fortunato2018": "crossref"
+ }
+}

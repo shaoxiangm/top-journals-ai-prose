@@ -1,0 +1,109 @@
+field,tier,year,n,n_janoct,n_venues
+Computer Science,Standard,2018,385,321,18
+Computer Science,Standard,2019,379,319,18
+Computer Science,Standard,2020,391,332,18
+Computer Science,Standard,2021,388,335,18
+Computer Science,Standard,2022,396,318,18
+Computer Science,Standard,2023,394,335,18
+Computer Science,Standard,2024,397,319,18
+Computer Science,Standard,2025,398,315,18
+Computer Science,Standard,2026,389,359,18
+Computer Science,Top,2018,398,343,12
+Computer Science,Top,2019,393,359,12
+Computer Science,Top,2020,397,361,12
+Computer Science,Top,2021,396,358,12
+Computer Science,Top,2022,396,359,12
+Computer Science,Top,2023,398,361,12
+Computer Science,Top,2024,397,357,12
+Computer Science,Top,2025,397,364,12
+Computer Science,Top,2026,398,389,12
+Economics,Standard,2018,293,260,11
+Economics,Standard,2019,299,247,11
+Economics,Standard,2020,299,257,11
+Economics,Standard,2021,307,251,11
+Economics,Standard,2022,303,247,11
+Economics,Standard,2023,326,255,11
+Economics,Standard,2024,317,247,11
+Economics,Standard,2025,345,265,11
+Economics,Standard,2026,339,284,11
+Economics,Top,2018,333,291,10
+Economics,Top,2019,338,275,10
+Economics,Top,2020,334,292,10
+Economics,Top,2021,343,285,10
+Economics,Top,2022,367,320,10
+Economics,Top,2023,351,297,10
+Economics,Top,2024,358,300,10
+Economics,Top,2025,363,287,10
+Economics,Top,2026,370,316,10
+History,Standard,2018,123,103,7
+History,Standard,2019,133,115,7
+History,Standard,2020,118,98,7
+History,Standard,2021,149,129,7
+History,Standard,2022,196,161,7
+History,Standard,2023,173,145,7
+History,Standard,2024,134,111,7
+History,Standard,2025,129,106,7
+History,Standard,2026,143,134,7
+History,Top,2018,97,83,6
+History,Top,2019,96,87,6
+History,Top,2020,93,72,6
+History,Top,2021,111,92,6
+History,Top,2022,104,91,6
+History,Top,2023,129,116,6
+History,Top,2024,121,100,6
+History,Top,2025,129,105,6
+History,Top,2026,126,112,6
+Medicine,Standard,2018,365,307,18
+Medicine,Standard,2019,362,301,18
+Medicine,Standard,2020,370,317,18
+Medicine,Standard,2021,369,319,18
+Medicine,Standard,2022,368,299,18
+Medicine,Standard,2023,379,315,18
+Medicine,Standard,2024,381,332,18
+Medicine,Standard,2025,382,307,18
+Medicine,Standard,2026,389,346,18
+Medicine,Top,2018,375,317,12
+Medicine,Top,2019,389,313,12
+Medicine,Top,2020,385,325,12
+Medicine,Top,2021,391,314,12
+Medicine,Top,2022,387,316,12
+Medicine,Top,2023,390,332,12
+Medicine,Top,2024,382,328,12
+Medicine,Top,2025,385,335,12
+Medicine,Top,2026,387,326,12
+Physics & Astronomy,Standard,2018,322,274,17
+Physics & Astronomy,Standard,2019,305,243,18
+Physics & Astronomy,Standard,2020,339,290,18
+Physics & Astronomy,Standard,2021,355,298,18
+Physics & Astronomy,Standard,2022,348,283,18
+Physics & Astronomy,Standard,2023,362,299,18
+Physics & Astronomy,Standard,2024,359,304,18
+Physics & Astronomy,Standard,2025,360,293,18
+Physics & Astronomy,Standard,2026,378,313,18
+Physics & Astronomy,Top,2018,362,302,12
+Physics & Astronomy,Top,2019,362,299,12
+Physics & Astronomy,Top,2020,357,282,12
+Physics & Astronomy,Top,2021,373,316,12
+Physics & Astronomy,Top,2022,374,311,12
+Physics & Astronomy,Top,2023,369,301,12
+Physics & Astronomy,Top,2024,383,317,12
+Physics & Astronomy,Top,2025,375,317,12
+Physics & Astronomy,Top,2026,382,317,12
+Sociology,Standard,2018,370,331,9
+Sociology,Standard,2019,384,326,9
+Sociology,Standard,2020,375,313,9
+Sociology,Standard,2021,375,296,9
+Sociology,Standard,2022,379,308,9
+Sociology,Standard,2023,382,319,9
+Sociology,Standard,2024,387,332,9
+Sociology,Standard,2025,386,312,9
+Sociology,Standard,2026,393,331,9
+Sociology,Top,2018,382,318,7
+Sociology,Top,2019,385,344,7
+Sociology,Top,2020,388,336,7
+Sociology,Top,2021,395,345,7
+Sociology,Top,2022,394,342,7
+Sociology,Top,2023,395,320,7
+Sociology,Top,2024,397,346,7
+Sociology,Top,2025,394,329,7
+Sociology,Top,2026,395,357,7

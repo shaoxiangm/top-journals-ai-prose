@@ -1,0 +1,13 @@
+field,tier,n_journals,med_2yr,med_h,n_papers,n_janoct
+Computer Science,Standard,18,7.779999999999999,186.5,3517,2953
+Computer Science,Top,12,13.77,349.0,3570,3251
+Economics,Standard,11,3.94,98.0,2828,2313
+Economics,Top,10,6.77,210.5,3157,2663
+History,Standard,7,0.38,31.0,1298,1102
+History,Top,6,0.5,69.0,1006,858
+Medicine,Standard,18,2.8449999999999998,183.5,3365,2843
+Medicine,Top,12,6.98,379.0,3471,2906
+Physics & Astronomy,Standard,18,3.145,168.0,3128,2597
+Physics & Astronomy,Top,12,6.640000000000001,485.5,3337,2762
+Sociology,Standard,9,2.85,135.0,3431,2868
+Sociology,Top,7,5.3,191.0,3525,3037

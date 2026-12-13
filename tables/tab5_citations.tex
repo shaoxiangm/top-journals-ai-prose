@@ -1,0 +1,19 @@
+\begin{table}[t]\centering\small
+\caption{RQ4: two-year citation returns per 1 SD of \texttt{style\_shift\_z} (journal FE, field$\times$year FE, log team size, international collaboration, log references; journal-clustered SEs).}\label{tab:cit}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrl}
+\toprule
+Specification & Model & Coef. & 95\% CI & $p$ & $N$ & Conv. \\
+\midrule
+Pooled 2019--2021 & PPML & -0.009 & [-0.063, +0.044] & 0.731 & 11,623 & yes \\
+Pooled 2019--2021 & NB2 & +0.006 & [-0.032, +0.043] & 0.765 & 11,623 & yes \\
+Pooled 2019--2021 & OLS log(1+c) & +0.005 & [-0.013, +0.023] & 0.607 & 11,623 & yes \\
+Pooled 2023--2024 & PPML & +0.022 & [-0.024, +0.069] & 0.351 & 8,061 & yes \\
+Pooled 2023--2024 & NB2 & +0.032 & [+0.000, +0.063] & 0.049 & 8,061 & yes \\
+Pooled 2023--2024 & OLS log(1+c) & +0.022 & [+0.007, +0.038] & 0.005 & 8,061 & yes \\
+Interaction (post -- pre) & PPML & +0.031 & [-0.037, +0.099] & 0.373 & 19,684 & yes \\
+Interaction (post -- pre) & NB2 & +0.022 & [-0.029, +0.072] & 0.395 & 19,684 & yes \\
+Interaction (post -- pre) & OLS log(1+c) & +0.016 & [-0.010, +0.041] & 0.229 & 19,684 & yes \\
+\bottomrule
+\end{tabular}}
+\end{table}

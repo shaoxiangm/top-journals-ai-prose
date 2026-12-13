@@ -1,0 +1,14 @@
+step,description,n_in,n_affected,action
+sampled_unique,Sampled records (unique work ids),39304,0,n/a
+empty,Empty reconstructed abstract,39304,0,dropped
+html,HTML tags/entities stripped,39304,11,stripped
+copyright,Copyright tail stripped,39304,80,stripped
+headings,Structured-abstract headings stripped,39304,3637,stripped
+non_english,Non-English (langdetect or >1% non-Latin script),39304,99,dropped
+bilingual,Bilingual leakage (one half not English),39205,1,dropped
+truncated,Truncated (ends with ellipsis),39204,100,dropped
+short,Short abstract (<100 words),39104,2989,dropped
+long,Over-long abstract (>600 words),36115,479,dropped
+dup_text,Duplicate abstract text,35636,3,dropped
+final,Final audited analysis sample,35633,0,n/a
+final_janoct,of which published Jan-Oct (matched-month sample),35633,30153,subset

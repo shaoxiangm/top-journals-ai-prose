@@ -1,0 +1,44 @@
+{
+ "Computer Science": {
+  "group": "STEM",
+  "filter": "primary_topic.field.id:17",
+  "openalex_id": "https://openalex.org/fields/17",
+  "openalex_name": "Computer Science",
+  "parent_field": null
+ },
+ "Physics & Astronomy": {
+  "group": "STEM",
+  "filter": "primary_topic.field.id:31",
+  "openalex_id": "https://openalex.org/fields/31",
+  "openalex_name": "Physics and Astronomy",
+  "parent_field": null
+ },
+ "Medicine": {
+  "group": "STEM",
+  "filter": "primary_topic.field.id:27",
+  "openalex_id": "https://openalex.org/fields/27",
+  "openalex_name": "Medicine",
+  "parent_field": null
+ },
+ "Economics": {
+  "group": "HSS",
+  "filter": "primary_topic.field.id:20",
+  "openalex_id": "https://openalex.org/fields/20",
+  "openalex_name": "Economics, Econometrics and Finance",
+  "parent_field": null
+ },
+ "Sociology": {
+  "group": "HSS",
+  "filter": "primary_topic.subfield.id:3312",
+  "openalex_id": "https://openalex.org/subfields/3312",
+  "openalex_name": "Sociology and Political Science",
+  "parent_field": "Social Sciences"
+ },
+ "History": {
+  "group": "HSS",
+  "filter": "primary_topic.subfield.id:1202",
+  "openalex_id": "https://openalex.org/subfields/1202",
+  "openalex_name": "History",
+  "parent_field": "Arts and Humanities"
+ }
+}
