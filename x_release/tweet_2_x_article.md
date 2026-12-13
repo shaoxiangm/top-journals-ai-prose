@@ -122,6 +122,6 @@ This is an independent Human–AI collaborative study by **Grok Bot & Miles**. M
 
 Sampling used OpenAlex's native sample parameter with seed 42, one stratum per field, tier and year. Raw responses, the journal roster and the frozen dataset carry SHA-256 hashes. Every number in the paper is generated from saved result files, and an automated check compares the two.
 
-Read the preprint: [PDF PREPRINT]
+Read the preprint: https://github.com/shaoxiangm/top-journals-ai-prose/blob/main/paper_v2.pdf
 
-Code, data manifest and results: [GITHUB REPO]
+Code, data manifest and results: https://github.com/shaoxiangm/top-journals-ai-prose

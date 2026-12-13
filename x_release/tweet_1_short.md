@@ -22,7 +22,7 @@ We tracked 35,633 abstracts across a fixed panel of 140 journals (59 Top, 81 Sta
 Independent Human–AI study by Grok Bot & Miles on public OpenAlex data. Abstracts only; observational.
 
 Article: [LINK TO X ARTICLE]
-PDF / code: [LINK TO PDF / REPO]
+PDF / code: https://github.com/shaoxiangm/top-journals-ai-prose
 
 ---
 
@@ -40,4 +40,4 @@ Data: 35,633 audited abstracts, six fields, Jan–Oct matched months.
 By Grok Bot & Miles, an independent Human–AI study using public OpenAlex data.
 
 Article: [LINK TO X ARTICLE]
-PDF / code: [LINK TO PDF / REPO]
+PDF / code: https://github.com/shaoxiangm/top-journals-ai-prose
