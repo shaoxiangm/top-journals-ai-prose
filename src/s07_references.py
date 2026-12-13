@@ -1,6 +1,6 @@
 """Verify every reference via live Crossref (DOI) or OpenAlex lookup; write paper/references.bib from returned metadata only."""
 import json, os, re, requests
-from oa_client import ROOT, MAILTO, get
+from oa_client import ROOT, get
 REFS = {"kobak2025": "10.1126/sciadv.adt3813", "liang2023detectors": "10.1016/j.patter.2023.100779",
         "santossilva2006": "10.1162/rest.88.4.641", "cameron1990": "10.1016/0304-4076(90)90014-k",
         "mccarthy2010": "10.3758/brm.42.2.381", "covington2010": "10.1080/09296171003643098",
@@ -9,7 +9,7 @@ REFS = {"kobak2025": "10.1126/sciadv.adt3813", "liang2023detectors": "10.1016/j.
         "gray2024": "10.48550/arxiv.2403.16887", "fortunato2018": "10.1126/science.aao0185"}
 out, log = [], {}
 for key, doi in REFS.items():
-    r = requests.get(f"https://api.crossref.org/works/{doi}", params={"mailto": MAILTO}, timeout=60)
+    r = requests.get(f"https://api.crossref.org/works/{doi}", timeout=60)
     if r.status_code == 200:
         m = r.json()["message"]
         title = m["title"][0]; authors = [f"{a.get('family','')}, {a.get('given','')}".strip(", ") for a in m.get("author", [])]

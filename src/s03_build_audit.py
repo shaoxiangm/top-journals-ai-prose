@@ -84,7 +84,7 @@ def build():
     raw = sorted(glob.glob(os.path.join(RAW, "**", "*.json.gz"), recursive=True))
     log = [json.loads(l) for l in open(os.path.join(RAW, "request_log.jsonl"))]
     paid = [r for r in log if r.get("credits_used") not in (None, "0")]
-    man = dict(created_utc=utcnow(), source="OpenAlex REST API (no key, mailto polite pool)",
+    man = dict(created_utc=utcnow(), source="OpenAlex REST API (no key)",
                sampling=dict(method="OpenAlex sample=N&seed=S per (field,tier,year) stratum; OR-filter on frozen panel source ids",
                              n_per_stratum=N_PER, seed=SEED, common_filter=COMMON, select=SELECT,
                              field_definitions={k: dict(group=v[0], filter=v[1]) for k, v in FIELDS.items()}),

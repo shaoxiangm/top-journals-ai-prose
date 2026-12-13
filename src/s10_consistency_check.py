@@ -5,7 +5,7 @@
 (e) every bib entry was verified live (results/reference_verification.json) and DOIs are re-resolved now via doi.org/Crossref/OpenAlex."""
 import os, re, json
 import numpy as np, pandas as pd, requests
-from oa_client import ROOT, MAILTO
+from oa_client import ROOT
 R = os.path.join(ROOT, "results")
 prov = json.load(open(os.path.join(R, "latex_provenance.json")))
 fails, n = [], 0
@@ -80,10 +80,10 @@ keys = re.findall(r"@article\{(\w+),", bib); cited = set(k for c in re.findall(r
 live = {}
 for k in keys:
     doi = ver[k]["doi"]
-    r = requests.get(f"https://api.crossref.org/works/{doi}", params={"mailto": MAILTO}, timeout=60)
+    r = requests.get(f"https://api.crossref.org/works/{doi}", timeout=60)
     if r.status_code == 200: live[k] = ("crossref", r.json()["message"]["title"][0])
     else:
-        r = requests.get(f"https://api.openalex.org/works/doi:{doi}", params={"mailto": MAILTO}, timeout=60)
+        r = requests.get(f"https://api.openalex.org/works/doi:{doi}", timeout=60)
         live[k] = ("openalex", r.json().get("title") if r.status_code == 200 else None)
     if not live[k][1] or live[k][1].lower()[:40] != ver[k]["title"].lower()[:40]: fails.append(("reference", k, live[k], ver[k]["title"]))
 out = dict(n_checked_values=n, n_macros=len(prov["macros"]), n_table_rows=sum(len(v) for v in prov["tables"].values()), n_failures=len(fails),

@@ -1,15 +1,14 @@
-"""Polite OpenAlex client: exponential backoff, request + rate-limit logging, gzip raw caching (V2)."""
+"""OpenAlex client: exponential backoff, request + rate-limit logging, gzip raw caching (V2)."""
 import gzip, hashlib, json, os, time, datetime as dt
 import requests
 
-MAILTO = "milesmiaosx@mail.grokbot.com"
 BASE = "https://api.openalex.org"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "data", "raw")
 LOG = os.path.join(RAW, "request_log.jsonl")
 os.makedirs(RAW, exist_ok=True)
 S = requests.Session()
-S.headers.update({"User-Agent": f"v2-study-llm-prose (mailto:{MAILTO})", "From": MAILTO})
+S.headers.update({"User-Agent": "v2-study-llm-prose"})
 
 
 def utcnow():
@@ -18,8 +17,6 @@ def utcnow():
 
 def get(path, params, cache_name=None, max_tries=8, base=BASE):
     params = dict(params)
-    if base == BASE:
-        params["mailto"] = MAILTO
     if cache_name:
         fp = os.path.join(RAW, cache_name + ".json.gz")
         os.makedirs(os.path.dirname(fp), exist_ok=True)
